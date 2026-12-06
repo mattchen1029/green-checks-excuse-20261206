@@ -1,0 +1,1 @@
+{"description":"One-line excuse from an AI agent: all checks green, nothing runs. Entry for make.fun's Green Checks, Broken Everything bounty.","license":"MIT","main":"main.ts","name":"green-checks-excuse-20261206","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
